@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Product Grid</title>
+    <p><b>Name:</b> Vaibhav Chaudhary</p>
+    <p><b>Section:</b> CSE 14</p>
+    <p><b>Roll Number:</b> 2026B01011177</p>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 20px;
+            text-align: center;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            max-width: 1200px;
+            margin: 20px auto;
+        }
+        .card {
+            background-color: #ffffff;
+            border-radius: 8px;
+            padding: 20px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .card img {
+            max-width: 100%;
+            height: auto;
+            margin-bottom: 10px;
+        }
+        .card h3 {
+            margin: 10px 0 5px;
+            font-size: 18px;
+        }
+        .card p {
+            color: #666;
+            font-size: 13px;
+            margin: 5px 0;
+        }
+        .price {
+            font-weight: bold;
+            color: #222;
+            font-size: 15px;
+            margin-top: 8px;
+        }
+
+        /* Tablet (<= 1024px): 2 columns */
+        @media (max-width: 1024px) {
+            .grid-container {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Mobile (<= 600px): 1 column */
+        @media (max-width: 600px) {
+            .grid-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>Responsive Product Grid</h2>
+
+    <div class="grid-container">
+        <div class="card">
+            <img src="charger.jpg" alt="Charger">
+            <h3>Charger</h3>
+            <p>45 watt fast charger.</p>
+            <div class="price">&#8377;499</div>
+        </div>
+
+        <div class="card">
+            <img src="earphones wired.jpg" alt="Wired Earphones">
+            <h3>Wired Earphones</h3>
+            <p>Durable and stylish for daily use.</p>
+            <div class="price">&#8377;799</div>
+        </div>
+
+        <div class="card">
+            <img src="earbuds.jpg" alt="Earbuds">
+            <h3>Earbuds</h3>
+            <p>Wireless and high-quality sound.</p>
+            <div class="price">&#8377;1,299</div>
+        </div>
+
+        <div class="card">
+            <img src="wireless headphones.jpg" alt="Wireless Headphones">
+            <h3>Wireless Headphones</h3>
+            <p>Trendy design with premium quality and Great Battery Life.</p>
+            <div class="price">&#8377;3,999</div>
+        </div>
+    </div>
+</body>
+</html>
