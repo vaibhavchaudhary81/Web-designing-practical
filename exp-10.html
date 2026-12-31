@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEase - Responsive Navbar with Hamburger Menu</title>
+    <p><b>Name:</b> Vaibhav Chaudhary</p>
+    <p><b>Section:</b> CSE 14</p>
+    <p><b>Roll Number:</b> 2026B01011177</p>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background-color: #fff;
+            color: #222;
+        }
+
+        /* Mobile-first Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #222;
+            color: #fff;
+            padding: 1rem 1.5rem;
+            position: relative;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        /* Hidden checkbox for toggle */
+        #menu-toggle {
+            display: none;
+        }
+
+        /* Hamburger Icon (visible on mobile) */
+        .hamburger {
+            display: block;
+            font-size: 1.75rem;
+            cursor: pointer;
+            user-select: none;
+            line-height: 1;
+        }
+
+        /* Dropdown links (hidden by default on mobile) */
+        .nav-links {
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            list-style: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            width: 100%;
+            background-color: #333;
+            padding: 1rem 0;
+            gap: 0.75rem;
+            z-index: 10;
+        }
+
+        .nav-links li {
+            width: 100%;
+            text-align: center;
+        }
+
+        .nav-links a {
+            display: block;
+            width: 100%;
+            color: #fff;
+            text-decoration: none;
+            padding: 0.5rem 0;
+            font-size: 1rem;
+        }
+
+        .nav-links a:hover {
+            background-color: #444;
+        }
+
+        /* Checkbox Hack: show menu when checked */
+        #menu-toggle:checked ~ .nav-links {
+            display: flex;
+        }
+
+        .actions {
+            display: flex;
+            gap: 1rem;
+            align-items: center;
+        }
+
+        .actions a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+
+        .actions a:hover {
+            color: #ffd166;
+        }
+
+        /* Main Section */
+        .hero {
+            padding: 2rem 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero p {
+            font-size: 1rem;
+            color: #444;
+        }
+
+        /* Tablet & Desktop View */
+        @media (min-width: 769px) {
+            .hamburger {
+                display: none;
+            }
+
+            .nav-links {
+                display: flex;
+                flex-direction: row;
+                position: static;
+                width: auto;
+                background-color: transparent;
+                padding: 0;
+                gap: 1.5rem;
+            }
+
+            .nav-links li {
+                width: auto;
+            }
+
+            .nav-links a {
+                display: inline-block;
+                width: auto;
+                padding: 0.25rem 0.4rem;
+            }
+
+            .nav-links a:hover {
+                background-color: transparent;
+                color: #ffd166;
+            }
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">ShopEase</div>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">&#9776;</label>
+
+        <ul class="nav-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
+            <li><a href="#">Deals</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+
+        <div class="actions">
+            <a href="#">Cart &#128722;</a>
+            <a href="#">Login</a>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <h1>Welcome to ShopEase!</h1>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </section>
+</body>
+</html>
